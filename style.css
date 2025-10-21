@@ -1,0 +1,38 @@
+    body {
+        background: gray;
+    }
+    
+    HEader {
+        background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCxzvrcsxdmuVd3l8eDPaCXnuwwD6NwWCnPg&s");
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-size: 100%;
+        z-index: 1;
+        width: 900px;
+        height: 200px;
+    }
+    
+    h1 {
+        color: transparent;
+        -webkit-text-stroke: 2px red;
+        -webkit-background-clip: text;
+        background-clip: text;
+        padding: 20px;
+        font-size: 60px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFonf;
+    }
+    
+    img {
+        margin-top: 20vh;
+        margin-left: 10vh;
+    }
+    
+    h2 {
+        color: wheat;
+        font-size: 30px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+    
+    h3 {
+        color: wheat;
+    }
